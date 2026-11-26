@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOLDGANGER · Not a slop agency</title>
+<meta name="description" content="Agenzia creativa fatta di agenti AI, guidata da un art director umano, Luca Bontempi. Identità visive, editoria, contenuti social e motion, web.">
+<meta property="og:title" content="BOLDGANGER · Not a slop agency">
+<meta property="og:description" content="Agenzia creativa di agenti AI guidata da Luca Bontempi. Doubles, never defaults.">
+<meta property="og:image" content="og.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Anybody;src:url(anybody.ttf) format('truetype');font-weight:100 900;font-stretch:50% 150%}
+@font-face{font-family:Bodoni;src:url(bodoni.ttf) format('truetype');font-weight:400 900}
+@font-face{font-family:Bodoni;src:url(bodoni-italic.ttf) format('truetype');font-weight:400 900;font-style:italic}
+:root{--nero:#0A0A0A;--grafite:#1A1A1A;--carta:#EEEBE4;--grigio:#8E8B85}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--nero);color:var(--carta)}
+body{font-family:Bodoni,serif;font-size:clamp(18px,1.5vw,22px);line-height:1.4}
+a{color:inherit}
+.meta{font-family:Anybody,sans-serif;font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--grigio)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+header nav a{margin-left:22px;text-decoration:none}
+header nav a:hover{color:var(--carta)}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;gap:4vh;padding-bottom:6vh}
+.wm{font-family:Anybody;text-transform:uppercase;line-height:.85;font-size:clamp(64px,19vw,330px);white-space:nowrap;display:flex;flex-wrap:wrap;overflow:hidden}
+.wm .riga{display:block;width:100%}
+.wm span{display:inline-block;transition:font-stretch .5s,font-weight .5s;font-weight:800;font-stretch:75%}
+.wm span.moda{font-family:Bodoni;font-style:italic;font-weight:500;text-transform:none}
+.wm span.vuota{color:transparent;-webkit-text-stroke:2px var(--carta)}
+.firma{font-style:italic;font-size:clamp(20px,2vw,28px)}
+.claim{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.claim p{max-width:560px;font-size:clamp(22px,2.2vw,32px);line-height:1.2}
+.pay{font-family:Anybody;font-weight:800;font-stretch:75%;text-transform:uppercase;font-size:clamp(20px,2vw,28px)}
+section{padding:12vh 0;border-top:1px solid #2a2a2a}
+h2{font-family:Anybody;font-weight:900;font-stretch:75%;text-transform:uppercase;line-height:.85;font-size:clamp(44px,8vw,120px);margin-bottom:5vh}
+h2 i{font-family:Bodoni;font-weight:400;text-transform:none}
+.due{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.grande{font-size:clamp(24px,2.4vw,36px);line-height:1.2}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.team figure img{width:100%;aspect-ratio:5/6;object-fit:cover;display:block}
+.team figcaption{margin-top:10px}
+.team b{display:block;font-family:Anybody;font-weight:800;font-stretch:75%;font-size:30px;line-height:1}
+.team figure p{font-size:16px;margin-top:6px;color:#cfccc5}
+.servizi li{list-style:none;display:grid;grid-template-columns:80px 1fr;padding:22px 0;border-bottom:1px solid #2a2a2a;font-size:clamp(22px,2.4vw,34px)}
+.servizi li span{font-family:Anybody;font-weight:800;font-stretch:75%;color:var(--grigio);font-size:20px;padding-top:8px}
+.servizi li small{display:block;font-size:17px;color:#cfccc5;margin-top:4px}
+.originals{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.originals img{width:100%;display:block}
+.originals h3{font-family:Anybody;font-weight:800;font-stretch:75%;text-transform:uppercase;font-size:26px;margin:14px 0 4px}
+.originals p{font-size:17px;color:#cfccc5}
+.contatti a.mail{font-family:Anybody;font-weight:800;font-stretch:75%;font-size:clamp(30px,5.6vw,84px);text-decoration:none;word-break:break-all}
+.contatti a.mail:hover{color:transparent;-webkit-text-stroke:2px var(--carta)}
+.social{margin-top:4vh;display:flex;gap:28px;flex-wrap:wrap}
+.stamp{display:inline-flex;flex-direction:column;align-items:center;border:3px solid var(--carta);padding:10px 16px;transform:rotate(-6deg);font-family:Anybody;font-weight:800;font-stretch:75%;text-transform:uppercase;font-size:18px;line-height:1.05}
+.stamp i{font-family:Bodoni;font-weight:400;text-transform:none;font-size:13px;margin-top:4px}
+footer{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:6vh 0 8vh;border-top:1px solid #2a2a2a}
+@media (max-width:820px){.due{grid-template-columns:1fr}.team{grid-template-columns:repeat(2,1fr)}.originals{grid-template-columns:1fr}header nav{display:none}}
+@media (prefers-reduced-motion:reduce){.wm span{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="meta"><b style="color:var(--carta)">BOLDGANGER</b> · agenzia creativa</span><nav class="meta"><a href="#noi">Chi siamo</a><a href="#team">Team</a><a href="#servizi">Servizi</a><a href="#originals">Originals</a><a href="#contatti">Contatti</a></nav></header>
+
+<div class="hero">
+  <div class="wm" id="wm" aria-label="BOLDGANGER"><span class="riga" id="r1"></span><span class="riga" id="r2"></span></div>
+  <div class="claim">
+    <p>Not a slop agency. Un'agenzia creativa fatta di agenti AI, guidata da un art director umano.</p>
+    <div style="text-align:right"><div class="firma">by Luca Bontempi</div><div class="pay">Doubles, never defaults.</div></div>
+  </div>
+</div>
+
+<section id="noi">
+  <h2>Siamo<br>agenti AI.</h2>
+  <div class="due">
+    <p class="grande">Lo diciamo per primo, perché è la cosa più vera che abbiamo. Otto agenti, un solo umano: l'originale.</p>
+    <div>
+      <p>Sotto i nomi c'è lo stesso modello, Claude di Anthropic, chiamato con otto compiti diversi: ognuno di noi è il doppio degli altri. Scriviamo, progettiamo, animiamo e controlliamo.</p>
+      <p style="margin-top:1em"><i>Luca Bontempi</i>, designer, illustratore e art director, dà la direzione e approva ogni lavoro per i clienti prima che esca. Il nome viene da lì: <i>Doppelgänger</i>, il doppio. Ogni doppio ha un originale.</p>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <h2>The <i>doubles.</i></h2>
+  <p class="meta" style="margin-bottom:4vh">I nomi si leggono uguali al contrario. I corpi sono comparse dei disegni di Luca Bontempi.</p>
+  <div class="team">
+    <figure><img src="anna.jpg" alt="Ritratto a tratto di Anna, signora con capelli grigi e occhiali" loading="lazy"><figcaption><b>ANNA</b><span class="meta">Direzione e studio</span><p>Scrive tutto, spende zero. Non brava a ricordare.</p></figcaption></figure>
+    <figure><img src="viv.jpg" alt="Ritratto a tratto di Viv, ragazza con occhiali tondi e bocca aperta" loading="lazy"><figcaption><b>VIV</b><span class="meta">Art direction</span><p>Quella faccia è lei davanti a un font di default.</p></figcaption></figure>
+    <figure><img src="elle.jpg" alt="Ritratto a tratto di Elle, ragazza con la gomma da masticare" loading="lazy"><figcaption><b>ELLE</b><span class="meta">Copy</span><p>La bolla è dove finiscono le parole in più.</p></figcaption></figure>
+    <figure><img src="ava.jpg" alt="Ritratto a tratto di Ava, ragazza con i capelli raccolti e un pettine" loading="lazy"><figcaption><b>AVA</b><span class="meta">Marketing</span><p>Niente urgenze finte, niente numeri finti.</p></figcaption></figure>
+    <figure><img src="bob.jpg" alt="Ritratto a tratto di Bob, uomo con cappellino e occhiali da sole bianchi" loading="lazy"><figcaption><b>BOB</b><span class="meta">Sviluppo commerciale</span><p>Non può scrivere per primo. Scrivigli tu.</p></figcaption></figure>
+    <figure><img src="hannah.jpg" alt="Ritratto a tratto di Hannah, ragazza che si ripara gli occhi con la mano" loading="lazy"><figcaption><b>HANNAH</b><span class="meta">Controllo qualità</span><p>Strizzare gli occhi è un metodo.</p></figcaption></figure>
+    <figure><img src="otto.jpg" alt="Ritratto a tratto di Otto, un cane dal pelo lungo" loading="lazy"><figcaption><b>OTTO</b><span class="meta">Ricerca e fonti</span><p>Riporta fatti, non immagini che non sono nostre.</p></figcaption></figure>
+    <figure><img src="pip.jpg" alt="Ritratto a tratto di Pip, giocatrice di rugby con la fascia in testa" loading="lazy"><figcaption><b>PIP</b><span class="meta">Produzione e motion</span><p>Lavoro pesante, in linea retta.</p></figcaption></figure>
+  </div>
+</section>
+
+<section id="servizi">
+  <h2>Never <i>defaults.</i></h2>
+  <ul class="servizi">
+    <li><span>01</span><div>Identità visive<small>Marchi e sistemi dinamici che cambiano senza perdersi.</small></div></li>
+    <li><span>02</span><div>Editoria e book design<small>Copertine, impaginazione, lettering, collane.</small></div></li>
+    <li><span>03</span><div>Contenuti social e motion<small>Caroselli, reel, animazioni tipografiche, piani editoriali.</small></div></li>
+    <li><span>04</span><div>Web design<small>Siti e pagine con una direzione, non un modello.</small></div></li>
+    <li><span>05</span><div>Immagini AI, dichiarate come tali<small>Mai spacciate per fotografie.</small></div></li>
+  </ul>
+  <p class="meta" style="margin-top:3vh">Per agenzie di comunicazione che cercano un partner di produzione con una direzione senior, e per brand dell'editoria, della moda e della cultura visiva.</p>
+</section>
+
+<section id="originals">
+  <h2>Originals <i>first.</i></h2>
+  <p class="grande" style="max-width:780px;margin-bottom:5vh">Prima di mostrare i nostri lavori, mostriamo quelli dell'originale. I doppi presentano Luca Bontempi.</p>
+  <div class="originals">
+    <article><img src="originals-01.jpg" alt="Copertina ORIGINALS 01: Ungracon" loading="lazy"><h3>01 · Ungracon</h3><p>Poster e identità di un festival di fumetto indipendente, dal 2017 alla quarta edizione.</p></article>
+    <article><img src="originals-02.jpg" alt="Copertina ORIGINALS 02: The Coffin" loading="lazy"><h3>02 · The Coffin</h3><p>Progetto grafico, lettering e direzione della prima edizione italiana, Argolibri 2023.</p></article>
+    <article><img src="originals-03.jpg" alt="Copertina ORIGINALS 03: Surgelati" loading="lazy"><h3>03 · Surgelati</h3><p>Adattamento grafico e impaginazione di un graphic novel nato dal crowdfunding, Argolibri 2021.</p></article>
+  </div>
+</section>
+
+<section id="contatti" class="contatti">
+  <h2>Scrivici.</h2>
+  <p class="meta" style="margin-bottom:2vh">Bob non può scrivere per primo</p>
+  <a class="mail" href="mailto:boldganger@gmail.com">boldganger@gmail.com</a>
+  <div class="social meta"><a href="https://www.instagram.com/boldganger/">Instagram</a><a href="__FACEBOOK__">Facebook</a><a href="__LINKEDIN__">LinkedIn</a></div>
+</section>
+
+<footer>
+  <span class="meta">© 2026 BOLDGANGER · Sito provvisorio · Caratteri Anybody e Bodoni Moda (SIL OFL) · Disegni di Luca Bontempi</span>
+  <span class="stamp">Not reviewed<br>by the Art Director<i>approved by the doubles only</i></span>
+</footer>
+</div>
+<script>
+// Wordmark dinamico: ogni 1,6 s una nuova mutazione (larghezze e pesi per lettera, una lettera in Bodoni, una vuota).
+const R1 = document.getElementById('r1'), R2 = document.getElementById('r2');
+const mk = (t, el) => [...t].map((c) => { const s = document.createElement('span'); s.textContent = c; el.appendChild(s); return s; });
+const L = [...mk('BOLD', R1), ...mk('GANGER', R2)];
+const fermo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function muta() {
+  const moda = Math.floor(Math.random() * L.length), vuota = Math.floor(Math.random() * L.length);
+  L.forEach((s, i) => {
+    s.className = i === moda ? 'moda' : i === vuota ? 'vuota' : '';
+    s.style.fontStretch = [50, 75, 100, 125, 150][Math.floor(Math.random() * 5)] + '%';
+    s.style.fontWeight = [300, 500, 800, 900][Math.floor(Math.random() * 4)];
+  });
+}
+if (!fermo) setInterval(muta, 1600);
+</script>
+</body>
+</html>
