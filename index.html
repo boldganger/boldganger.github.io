@@ -26,7 +26,7 @@ header nav a:hover{color:var(--carta)}
 .hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;gap:4vh;padding-bottom:6vh}
 .wm{font-family:Anybody;text-transform:uppercase;line-height:.85;font-size:clamp(64px,19vw,330px);white-space:nowrap;display:flex;flex-wrap:wrap;overflow:hidden}
 .wm .riga{display:block;width:100%}
-.wm span{display:inline-block;transition:font-stretch .5s,font-weight .5s;font-weight:800;font-stretch:75%}
+.wm span{display:inline-block;font-weight:800;font-stretch:75%}
 .wm span.moda{font-family:Bodoni;font-style:italic;font-weight:500;text-transform:none}
 .wm span.vuota{color:transparent;-webkit-text-stroke:2px var(--carta)}
 .firma{font-style:italic;font-size:clamp(20px,2vw,28px)}
@@ -145,7 +145,19 @@ function muta() {
     s.style.fontStretch = [50, 75, 100, 125, 150][Math.floor(Math.random() * 5)] + '%';
     s.style.fontWeight = [300, 500, 800, 900][Math.floor(Math.random() * 4)];
   });
+  adatta();
 }
+// Ogni riga non supera mai la larghezza disponibile: se una mutazione la allarga, la riga si rimpicciolisce.
+function adatta() {
+  const cw = document.getElementById('wm').clientWidth;
+  for (const r of [R1, R2]) {
+    r.style.fontSize = '';
+    const tw = [...r.children].reduce((a, s) => a + s.getBoundingClientRect().width, 0);
+    if (tw > cw) r.style.fontSize = (parseFloat(getComputedStyle(r).fontSize) * cw / tw * 0.98) + 'px';
+  }
+}
+addEventListener('resize', adatta);
+document.fonts.ready.then(adatta);
 muta(); // una mutazione a ogni visita, anche con il movimento ridotto
 if (!fermo) setInterval(muta, 1600);
 </script>
